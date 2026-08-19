@@ -1,1 +1,3 @@
-# Sprint_6_
+# Sprint 6
+
+## Тестовый проект Sprint 6
